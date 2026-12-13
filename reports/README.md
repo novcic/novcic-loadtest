@@ -10,6 +10,7 @@ These runs targeted the isolated deployment via an SSH tunnel from one Windows c
 | [15:14 spot, stopped](20261213-151409/report.json) | 250 | 100 | 60 planned / 15 | 848 | 620 / 1,049 / 1,258 | 120 → 231 → 126 |
 | [15:29 spot](20261213-152944/report.json) | 50 | 30 | 60 / 0 | 1,800 | 153 / 585 / 1,022 | 149 → 213 → 661 |
 | [15:32 mixed](20261213-153201/report.json) | 30 | 20 | 45 / 5 | 868 | 155 / 232 / 376 | 122 → 162 → 178 |
+| [15:57 spot](20261213-155743/report.json) | 50 | 30 | 60 / 0 | 1,800 | 145 / 209 / 305 | 113 → 247 → 114 |
 
 ## Interpretation
 
