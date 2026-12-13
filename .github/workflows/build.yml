@@ -1,0 +1,18 @@
+name: Build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build -c Release -warnaserror
+      - run: dotnet format whitespace Load.csproj --no-restore --verify-no-changes
+      - name: Check unsafe input is rejected before network access
+        run: |
+          if dotnet run -c Release --no-build -- --traders 0 >output.log 2>&1; then exit 1; fi
+          grep -q "Invalid workload" output.log
