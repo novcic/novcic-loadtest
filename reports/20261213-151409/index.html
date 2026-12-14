@@ -1,0 +1,287 @@
+<!doctype html><meta charset=utf-8><title>Novčić load report</title><style>body{max-width:850px;margin:3em auto;background:#f6f8f2;color:#203c2d;font:16px system-ui}meter{width:70%}pre{padding:20px;background:white;overflow:auto}</style><h1>Novčić · RTT p95</h1><p>baseline · health · 5/5 accepted<br><meter min='0' max='1049.03' value='119.99'></meter> 119.99 ms</p><p>stress · health · 4/4 accepted<br><meter min='0' max='1049.03' value='231.42'></meter> 231.42 ms</p><p>stress · orders · 848/848 accepted<br><meter min='0' max='1049.03' value='1049.03'></meter> 1049.03 ms</p><p>stress · balances · 85/85 accepted<br><meter min='0' max='1049.03' value='194.44'></meter> 194.44 ms</p><p>stress · cancel · 0/56 accepted<br><meter min='0' max='1049.03' value='899.83'></meter> 899.83 ms</p><p>recovery · health · 12/12 accepted<br><meter min='0' max='1049.03' value='126.36'></meter> 126.36 ms</p><p>cleanup · cancel-all · 250/250 accepted<br><meter min='0' max='1049.03' value='287.03'></meter> 287.03 ms</p><h2>Run data</h2><p>RTT and queue in ms. Server histograms in seconds. -1 means unavailable.</p><pre>{
+  &quot;config&quot;: {
+    &quot;traders&quot;: 250,
+    &quot;rate&quot;: 100,
+    &quot;seconds&quot;: 60,
+    &quot;ramp&quot;: 15,
+    &quot;seed&quot;: 42,
+    &quot;cancel&quot;: 10,
+    &quot;mode&quot;: &quot;spot&quot;,
+    &quot;elapsed&quot;: 18.442944,
+    &quot;stopReason&quot;: &quot;Client falling behind&quot;,
+    &quot;revision&quot;: &quot;25e4b92&quot;,
+    &quot;target&quot;: &quot;nk.ax / novcic-load&quot;,
+    &quot;started&quot;: &quot;2026-12-13T15:13:14.8424632Z&quot;
+  },
+  &quot;achieved&quot;: 45.979644030801154,
+  &quot;groups&quot;: [
+    {
+      &quot;Phase&quot;: &quot;baseline&quot;,
+      &quot;Route&quot;: &quot;health&quot;,
+      &quot;count&quot;: 5,
+      &quot;accepted&quot;: 5,
+      &quot;unexpected&quot;: 0,
+      &quot;p50&quot;: 111.13,
+      &quot;p95&quot;: 119.99,
+      &quot;p99&quot;: 119.99,
+      &quot;queueMax&quot;: 0,
+      &quot;codes&quot;: {
+        &quot;200&quot;: 5
+      }
+    },
+    {
+      &quot;Phase&quot;: &quot;stress&quot;,
+      &quot;Route&quot;: &quot;health&quot;,
+      &quot;count&quot;: 4,
+      &quot;accepted&quot;: 4,
+      &quot;unexpected&quot;: 0,
+      &quot;p50&quot;: 104.52,
+      &quot;p95&quot;: 231.42,
+      &quot;p99&quot;: 231.42,
+      &quot;queueMax&quot;: 0,
+      &quot;codes&quot;: {
+        &quot;200&quot;: 4
+      }
+    },
+    {
+      &quot;Phase&quot;: &quot;stress&quot;,
+      &quot;Route&quot;: &quot;orders&quot;,
+      &quot;count&quot;: 848,
+      &quot;accepted&quot;: 848,
+      &quot;unexpected&quot;: 0,
+      &quot;p50&quot;: 620.1,
+      &quot;p95&quot;: 1049.03,
+      &quot;p99&quot;: 1257.55,
+      &quot;queueMax&quot;: 2546.02,
+      &quot;codes&quot;: {
+        &quot;200&quot;: 848
+      }
+    },
+    {
+      &quot;Phase&quot;: &quot;stress&quot;,
+      &quot;Route&quot;: &quot;balances&quot;,
+      &quot;count&quot;: 85,
+      &quot;accepted&quot;: 85,
+      &quot;unexpected&quot;: 0,
+      &quot;p50&quot;: 155.71,
+      &quot;p95&quot;: 194.44,
+      &quot;p99&quot;: 204.7,
+      &quot;queueMax&quot;: 0,
+      &quot;codes&quot;: {
+        &quot;200&quot;: 85
+      }
+    },
+    {
+      &quot;Phase&quot;: &quot;stress&quot;,
+      &quot;Route&quot;: &quot;cancel&quot;,
+      &quot;count&quot;: 56,
+      &quot;accepted&quot;: 0,
+      &quot;unexpected&quot;: 0,
+      &quot;p50&quot;: 396.79,
+      &quot;p95&quot;: 899.83,
+      &quot;p99&quot;: 1205,
+      &quot;queueMax&quot;: 0,
+      &quot;codes&quot;: {
+        &quot;400&quot;: 56
+      }
+    },
+    {
+      &quot;Phase&quot;: &quot;recovery&quot;,
+      &quot;Route&quot;: &quot;health&quot;,
+      &quot;count&quot;: 12,
+      &quot;accepted&quot;: 12,
+      &quot;unexpected&quot;: 0,
+      &quot;p50&quot;: 96.12,
+      &quot;p95&quot;: 126.36,
+      &quot;p99&quot;: 126.36,
+      &quot;queueMax&quot;: 0,
+      &quot;codes&quot;: {
+        &quot;200&quot;: 12
+      }
+    },
+    {
+      &quot;Phase&quot;: &quot;cleanup&quot;,
+      &quot;Route&quot;: &quot;cancel-all&quot;,
+      &quot;count&quot;: 250,
+      &quot;accepted&quot;: 250,
+      &quot;unexpected&quot;: 0,
+      &quot;p50&quot;: 157.01,
+      &quot;p95&quot;: 287.03,
+      &quot;p99&quot;: 358.01,
+      &quot;queueMax&quot;: 0,
+      &quot;codes&quot;: {
+        &quot;200&quot;: 250
+      }
+    }
+  ],
+  &quot;metrics&quot;: [
+    {
+      &quot;phase&quot;: &quot;baseline&quot;,
+      &quot;elapsed&quot;: 0.523412,
+      &quot;cpu&quot;: 51.54333333321847,
+      &quot;ram&quot;: 86297149440,
+      &quot;p95&quot;: 0.2342582417582417,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;baseline&quot;,
+      &quot;elapsed&quot;: 1.6785912,
+      &quot;cpu&quot;: 53.13999999981994,
+      &quot;ram&quot;: 86882992128,
+      &quot;p95&quot;: 0.22398936170212763,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;baseline&quot;,
+      &quot;elapsed&quot;: 2.7780794,
+      &quot;cpu&quot;: 53.13999999981994,
+      &quot;ram&quot;: 86882992128,
+      &quot;p95&quot;: 0.22398936170212763,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;baseline&quot;,
+      &quot;elapsed&quot;: 3.8731651,
+      &quot;cpu&quot;: 53.13999999981994,
+      &quot;ram&quot;: 86882992128,
+      &quot;p95&quot;: 0.22398936170212763,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;baseline&quot;,
+      &quot;elapsed&quot;: 4.9510233,
+      &quot;cpu&quot;: 53.13999999981994,
+      &quot;ram&quot;: 86882992128,
+      &quot;p95&quot;: 0.22398936170212763,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;stress&quot;,
+      &quot;elapsed&quot;: 6.4023197,
+      &quot;cpu&quot;: 51.053333333227776,
+      &quot;ram&quot;: 86718369792,
+      &quot;p95&quot;: 0.22033582089552234,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;stress&quot;,
+      &quot;elapsed&quot;: 11.3243939,
+      &quot;cpu&quot;: 50.180000000090025,
+      &quot;ram&quot;: 86714761216,
+      &quot;p95&quot;: 0.1881632653061222,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;stress&quot;,
+      &quot;elapsed&quot;: 16.4204563,
+      &quot;cpu&quot;: 50.68666666668529,
+      &quot;ram&quot;: 86644510720,
+      &quot;p95&quot;: 0.22203804347826073,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;stress&quot;,
+      &quot;elapsed&quot;: 21.443633,
+      &quot;cpu&quot;: 51.46666666663562,
+      &quot;ram&quot;: 86514114560,
+      &quot;p95&quot;: 0.8713888888888894,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 24.4938099,
+      &quot;cpu&quot;: 51.46666666663562,
+      &quot;ram&quot;: 86514114560,
+      &quot;p95&quot;: 0.8713888888888894,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 26.1552199,
+      &quot;cpu&quot;: 51.380000000121065,
+      &quot;ram&quot;: 86480646144,
+      &quot;p95&quot;: 0.8308333333333332,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 27.7690805,
+      &quot;cpu&quot;: 51.380000000121065,
+      &quot;ram&quot;: 86480646144,
+      &quot;p95&quot;: 0.8308333333333332,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 29.3563591,
+      &quot;cpu&quot;: 51.380000000121065,
+      &quot;ram&quot;: 86480646144,
+      &quot;p95&quot;: 0.8308333333333332,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 30.9650759,
+      &quot;cpu&quot;: 50.896666666803256,
+      &quot;ram&quot;: 86539247616,
+      &quot;p95&quot;: 0.8322222222222222,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 32.5678201,
+      &quot;cpu&quot;: 50.896666666803256,
+      &quot;ram&quot;: 86539247616,
+      &quot;p95&quot;: 0.8322222222222222,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 34.2376274,
+      &quot;cpu&quot;: 50.896666666803256,
+      &quot;ram&quot;: 86539247616,
+      &quot;p95&quot;: 0.8322222222222222,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 35.7813143,
+      &quot;cpu&quot;: 49.84999999993791,
+      &quot;ram&quot;: 86570754048,
+      &quot;p95&quot;: 0.8322222222222222,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 37.4422798,
+      &quot;cpu&quot;: 49.84999999993791,
+      &quot;ram&quot;: 86570754048,
+      &quot;p95&quot;: 0.8697222222222217,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 39.0173826,
+      &quot;cpu&quot;: 49.84999999993791,
+      &quot;ram&quot;: 86570754048,
+      &quot;p95&quot;: 0.8697222222222217,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 40.6449581,
+      &quot;cpu&quot;: 48.4100000000714,
+      &quot;ram&quot;: 86580133888,
+      &quot;p95&quot;: 0.8697222222222217,
+      &quot;wait&quot;: 4.75
+    },
+    {
+      &quot;phase&quot;: &quot;recovery&quot;,
+      &quot;elapsed&quot;: 42.2315486,
+      &quot;cpu&quot;: 48.4100000000714,
+      &quot;ram&quot;: 86580133888,
+      &quot;p95&quot;: 0.9547222222222217,
+      &quot;wait&quot;: 4.75
+    }
+  ]
+}</pre>
